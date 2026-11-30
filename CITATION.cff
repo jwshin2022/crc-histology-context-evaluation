@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the Zenodo DOI for the archived evaluation package if you use it."
+type: software
+title: "CRC histology context evaluation: bias, local contrast and training variability"
+version: "1.0.0"
+date-released: "2026-11-05"
+authors:
+  - family-names: Shin
+    given-names: Jee-Woo
+    affiliation: Hoseo University
+  - family-names: Hong
+    given-names: Chung-Pyo
+    affiliation: Hoseo University
+repository-code: "https://github.com/jwshin2022/crc-histology-context-evaluation"
+doi: "10.5281/zenodo.23969968"
