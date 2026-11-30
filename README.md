@@ -27,3 +27,7 @@ Authors: Jee-Woo Shin and Chung-Pyo Hong, Division of Computer Engineering, Hose
 CSV ordering is not meaningful; compare rows after matching all identifier columns.
 
 training_source/ contains the actual matched-model source adaptations for algorithm inspection; its README states the original-layout and feature dependencies.
+
+## Archived evaluation package
+
+Cite the [version 1.0.0 Zenodo archive](https://doi.org/10.5281/zenodo.23969968) when reusing the evaluation package. It records the source snapshot and the attribution for its processed inputs. See `CITATION.cff` for machine-readable citation details.
